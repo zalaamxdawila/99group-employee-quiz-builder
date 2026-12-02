@@ -4,6 +4,26 @@ import { env } from '../config/env.js';
 
 let cachedTemplates = null;
 
+async function resolvePromptsDir() {
+  const candidates = [
+    path.join(env.rootDir, 'prompts'),
+    path.join(env.serverDir, 'prompts'),
+    path.join(process.cwd(), 'prompts'),
+    path.join(process.cwd(), '..', 'prompts'),
+  ];
+
+  for (const dir of candidates) {
+    try {
+      await fs.access(path.join(dir, 'system_prompt.txt'));
+      return dir;
+    } catch {
+      // Try next candidate directory
+    }
+  }
+
+  throw new Error('Could not locate prompts/system_prompt.txt in any expected directory.');
+}
+
 /**
  * Loads raw prompt templates from /prompts so runtime behavior matches documented prompts.
  */
@@ -12,7 +32,7 @@ export async function loadPromptTemplates() {
     return cachedTemplates;
   }
 
-  const promptsDir = path.join(env.rootDir, 'prompts');
+  const promptsDir = await resolvePromptsDir();
   const [systemPrompt, userPromptTemplate] = await Promise.all([
     fs.readFile(path.join(promptsDir, 'system_prompt.txt'), 'utf-8'),
     fs.readFile(path.join(promptsDir, 'user_prompt_template.txt'), 'utf-8'),
