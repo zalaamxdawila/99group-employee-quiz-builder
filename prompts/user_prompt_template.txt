@@ -1,0 +1,16 @@
+Generate a 99 Group / Rumah123 internal employee training quiz using the parameters below.
+
+<quiz_parameters>
+  <topic>{{topic}}</topic>
+  <target_role>{{target_role}}</target_role>
+  <difficulty>{{difficulty}}</difficulty>
+  <language>{{language}}</language>
+  <num_questions>{{num_questions}}</num_questions>
+</quiz_parameters>
+
+Requirements:
+- Create exactly {{num_questions}} multiple-choice questions tailored to "{{target_role}}" at the "{{difficulty}}" level.
+- Ensure all quiz content (`quiz_title`, `question`, `options`, `explanation`, `category_tag`) is written in {{language}}.
+- Echo `topic` cleanly, set `target_role` to "{{target_role}}", and set `difficulty` to "{{difficulty}}".
+- Every `options` array must contain exactly 4 items, and `correct_index` must be an integer between 0 and 3 pointing to the single best answer.
+- Include practical 99 Group / Rumah123 context in each `explanation`.

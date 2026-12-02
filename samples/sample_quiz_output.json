@@ -1,0 +1,68 @@
+{
+  "quiz_title": "Jakarta Property Market & KPR Trends Readiness Quiz",
+  "topic": "Property Market Updates in Jakarta & KPR Trends",
+  "target_role": "Sales/Agent",
+  "difficulty": "Intermediate",
+  "questions": [
+    {
+      "question": "A first-time homebuyer in South Jakarta is comparing a subsidized-rate fixed KPR promo (first 3 years) with a floating-rate transition in Year 4. What should a Rumah123-certified agent advise first during consultation?",
+      "options": [
+        "Focus solely on the Year 1 promotional installment to close the booking fee faster",
+        "Stress-test the buyer's monthly Debt Service Ratio (DSR) against projected floating rates after the fixed period ends",
+        "Recommend taking the longest possible 30-year tenor without checking total interest cost",
+        "Advise the buyer to apply to five banks simultaneously on the same day without pre-screening SLIK OJK"
+      ],
+      "correct_index": 1,
+      "explanation": "At 99 Group / Rumah123, consultative selling requires protecting long-term buyer affordability. Stress-testing DSR against post-promo floating rates prevents payment shock and reduces KPR rejection or cancellation risk, unlike short-sighted promo-only pitches.",
+      "category_tag": "KPR Consultation"
+    },
+    {
+      "question": "When marketing landed residential projects in Jabodetabek corridors with newly opened LRT or MRT access, which buyer segment typically shows the strongest conversion on Rumah123?",
+      "options": [
+        "End-user commuters prioritizing door-to-station travel time and transparent total monthly outlay",
+        "Ultra-luxury cash buyers seeking only beachfront villas outside Java",
+        "Commercial warehouse tenants requiring heavy-truck loading docks",
+        "Short-term vacation renters looking exclusively for 3-night stays"
+      ],
+      "correct_index": 0,
+      "explanation": "Transit-Oriented Development (TOD) corridors around Jakarta strongly attract end-user professionals balancing housing price with commute reliability. Highlighting verified station distance and KPR simulations on Rumah123 listings directly drives qualified leads.",
+      "category_tag": "Jakarta Market Trends"
+    },
+    {
+      "question": "A buyer wants to reserve a secondary apartment in Central Jakarta priced at Rp 1.8 billion, but their SLIK OJK record shows an unresolved late credit card payment from two months ago. What is the best next step?",
+      "options": [
+        "Submit the KPR application immediately and hope the bank's credit analyst overlooks the record",
+        "Instruct the buyer to settle the overdue balance, obtain an official clearance letter (surat lunas), and verify SLIK status update before formal KPR submission",
+        "Ask the seller to split the deed into two smaller transactions to bypass bank underwriting",
+        "Guarantee the buyer 100% KPR approval in writing to secure the tanda jadi"
+      ],
+      "correct_index": 1,
+      "explanation": "Banks strictly check SLIK OJK (formerly BI Checking) during KPR underwriting. Guiding the buyer to clear arrears and secure a surat lunas preserves deal velocity and upholds Rumah123 agent credibility, whereas guaranteeing approval creates compliance liability.",
+      "category_tag": "Underwriting & Compliance"
+    },
+    {
+      "question": "During a period when benchmark interest rates remain elevated, how can a 99 Group partner agent keep primary developer inventory moving without eroding trust?",
+      "options": [
+        "Position developer-subsidized KPR rate programs, DP installment flexibility, and total cost-of-ownership comparisons",
+        "Remove the selling price from the listing and disclose it only after an in-person site visit",
+        "Copy competitor photos and mark every unit as 'Last Unit Available' regardless of stock",
+        "Discourage buyers from comparing multiple bank KPR offers"
+      ],
+      "correct_index": 0,
+      "explanation": "In higher-rate environments, buyers become payment-sensitive rather than indifferent. Showcasing verified developer KPR subsidies and transparent KPR simulations on Rumah123 helps buyers see realistic monthly affordability while maintaining listing integrity.",
+      "category_tag": "Sales Strategy"
+    },
+    {
+      "question": "Why is responding to a Rumah123 KPR-ready inquiry within 15 minutes critical for Jakarta secondary property conversions?",
+      "options": [
+        "Portal algorithms automatically delete listings that receive no reply within 20 minutes",
+        "High-intent buyers typically inquire across 3–5 listings in one session, and the first responsive agent anchors the viewing schedule",
+        "Banks only lock KPR interest rates if an agent replies within 15 minutes of a portal click",
+        "Response speed legally waives the requirement for a signed brokerage agreement"
+      ],
+      "correct_index": 1,
+      "explanation": "PropTech marketplace data consistently shows sharp lead decay after the first 15–30 minutes because active Jakarta buyers contact multiple listings at once. Fast, structured follow-up with KPR readiness questions turns portal clicks into booked viewings.",
+      "category_tag": "Lead Conversion"
+    }
+  ]
+}
